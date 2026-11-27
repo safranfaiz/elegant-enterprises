@@ -63,7 +63,7 @@ After editing `site.css`, bump the `?v=` query on the stylesheet link in each HT
 
 ## Contact form email (Send by email)
 
-The contact page sends enquiries in the browser via Web3Forms (no mail app popup). Each subject type uses a plain-text template in `js/contact-form.js`.
+The contact page sends inquiries in the browser via Web3Forms (no mail app popup). Each subject type uses a plain-text template in `js/contact-form.js`.
 
 1. Sign up at [web3forms.com](https://web3forms.com) and create a form with recipient **general@elegantenterprises.lk**.
 2. Copy the access key into `js/contact-email-config.js` (`accessKey: '…'`).

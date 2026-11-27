@@ -14,7 +14,7 @@
     bar.setAttribute('aria-label', 'Quick contact');
     bar.innerHTML =
       '<a href="tel:0741008160" aria-label="Call us"><i class="fas fa-phone" aria-hidden="true"></i> Call</a>' +
-      '<a class="m-wa" href="https://wa.me/94741008160?text=Hello%20Elegant%20Enterprises%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat</a>' +
+      '<a class="m-wa" href="https://wa.me/94741008160?text=Hello%20Elegant%20Enterprises%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat</a>' +
       '<a class="m-quote" href="contact.html">Get a quote</a>';
     document.body.appendChild(bar);
 

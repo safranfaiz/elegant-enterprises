@@ -23,7 +23,7 @@
       'Source: https://www.elegantenterprises.lk/contact.html'
     ].join('\n'),
     'Bulk / distribution': [
-      'ELEGANT ENTERPRISES — BULK / DISTRIBUTION ENQUIRY',
+      'ELEGANT ENTERPRISES — BULK / DISTRIBUTION INQUIRY',
       '=================================================',
       '',
       'A visitor is interested in bulk orders or distribution.',
@@ -46,7 +46,7 @@
       'ELEGANT ENTERPRISES — PRIVATE LABEL / OEM',
       '=========================================',
       '',
-      'A visitor enquired about private label or OEM manufacturing.',
+      'A visitor inquired about private label or OEM manufacturing.',
       '',
       'Contact details',
       '---------------',
@@ -82,11 +82,11 @@
       'Submitted: {{date}}',
       'Source: https://www.elegantenterprises.lk/contact.html'
     ].join('\n'),
-    'General enquiry': [
-      'ELEGANT ENTERPRISES — GENERAL ENQUIRY',
+    'General inquiry': [
+      'ELEGANT ENTERPRISES — GENERAL INQUIRY',
       '=====================================',
       '',
-      'A general enquiry was submitted via the website.',
+      'A general inquiry was submitted via the website.',
       '',
       'Contact details',
       '---------------',
@@ -109,7 +109,7 @@
     'Bulk / distribution': 'We are interested in bulk / distribution. Please advise MOQs, pricing, and delivery options.',
     'Private label / OEM manufacturing': 'We are exploring private label or OEM manufacturing. Please share capabilities, MOQs, and lead times.',
     'Factory visit': 'We would like to arrange a factory visit. Preferred date/time and number of visitors:',
-    'General enquiry': ''
+    'General inquiry': ''
   };
 
   var form = document.getElementById('contact-form');
@@ -138,7 +138,7 @@
   }
 
   function fillTemplate(subject, data) {
-    var template = SUBJECT_EMAIL_TEMPLATES[subject] || SUBJECT_EMAIL_TEMPLATES['General enquiry'];
+    var template = SUBJECT_EMAIL_TEMPLATES[subject] || SUBJECT_EMAIL_TEMPLATES['General inquiry'];
     var phoneLine = data.phone ? 'Phone: ' + data.phone : 'Phone: (not provided)';
     return template
       .replace(/\{\{name\}\}/g, data.name)
@@ -148,7 +148,7 @@
       .replace(/\{\{date\}\}/g, formatSubmittedAt());
   }
 
-  function enquiryLines() {
+  function inquiryLines() {
     var name = document.getElementById('name').value.trim();
     var phone = document.getElementById('phone').value.trim();
     var email = document.getElementById('email').value.trim();
@@ -248,7 +248,7 @@
   }
 
   function showErrorWithWhatsApp() {
-    var waUrl = 'https://wa.me/94741008160?text=' + encodeURIComponent(enquiryLines());
+    var waUrl = 'https://wa.me/94741008160?text=' + encodeURIComponent(inquiryLines());
     var html = 'Message wasn\'t sent. Please try again or send your message through <a class="contact-toast__link" href="' + waUrl + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>.';
     if (!toastEl || !toastTextEl) return;
     hideToast();
@@ -347,7 +347,7 @@
   if (sendWhatsAppBtn) {
     sendWhatsAppBtn.addEventListener('click', function () {
       if (!validateWhatsAppEnquiry()) return;
-      window.open('https://wa.me/94741008160?text=' + encodeURIComponent(enquiryLines()), '_blank', 'noopener');
+      window.open('https://wa.me/94741008160?text=' + encodeURIComponent(inquiryLines()), '_blank', 'noopener');
       document.getElementById('form-hint').classList.remove('hidden');
     });
   }

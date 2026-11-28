@@ -122,10 +122,10 @@
   <script src="https://cdn.tailwindcss.com" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/site.css?v=21">
-  <link rel="stylesheet" href="css/premium.css?v=3">
+  <link rel="stylesheet" href="css/site.css?v=27">
+  <link rel="stylesheet" href="css/premium.css?v=6">
   <link rel="icon" href="assets/logo.webp" type="image/webp">
   <link rel="icon" href="assets/logo.png" type="image/png">
   <script>document.documentElement.classList.add('js');</script>
@@ -196,6 +196,56 @@
   <main id="main-content">
     <!-- HERO -->
     <section class="hero-light hero-premium">
+      <svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+        <symbol id="ico-serviettes" viewBox="0 0 64 64">
+          <rect x="9" y="24" width="40" height="28" rx="4" fill="currentColor" opacity=".3" transform="rotate(-8 29 38)"/>
+          <rect x="13" y="20" width="40" height="28" rx="4" fill="currentColor" opacity=".55" transform="rotate(5 33 34)"/>
+          <rect x="12" y="14" width="40" height="30" rx="4" fill="currentColor"/>
+          <path d="M12 18a4 4 0 0 1 4-4h22L12 40z" fill="#fff" opacity=".35"/>
+          <path d="M46 19v20" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 4" opacity=".8"/>
+          <circle cx="40" cy="36" r="3" fill="#fff" opacity=".55"/>
+        </symbol>
+        <symbol id="ico-diaper" viewBox="0 0 64 64">
+          <path d="M8 20h48v6c0 17-10 28-24 28S8 43 8 26z" fill="currentColor"/>
+          <rect x="8" y="17" width="48" height="9" rx="3" fill="#fff" opacity=".45"/>
+          <rect x="3" y="20" width="9" height="9" rx="2.5" fill="#fff" stroke="currentColor" stroke-width="2"/>
+          <rect x="52" y="20" width="9" height="9" rx="2.5" fill="#fff" stroke="currentColor" stroke-width="2"/>
+          <path d="M20 31c4 9 20 9 24 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+          <path d="M32 38.5l1.6 3.2 3.5.5-2.5 2.5.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.5-2.5 3.5-.5z" fill="#fff" opacity=".85"/>
+        </symbol>
+        <symbol id="ico-toilet" viewBox="0 0 64 64">
+          <path d="M40 22h14v26l-3.5 3-3.5-3-3.5 3-3.5-3z" fill="currentColor" opacity=".45"/>
+          <path d="M40 31h14M40 40h14" stroke="#fff" stroke-width="1.6" stroke-dasharray="2 2" opacity=".9"/>
+          <path d="M10 14v36a16 6 0 0 0 32 0V14z" fill="currentColor"/>
+          <ellipse cx="26" cy="14" rx="16" ry="6" fill="currentColor"/>
+          <ellipse cx="26" cy="14" rx="16" ry="6" fill="#fff" opacity=".55"/>
+          <ellipse cx="26" cy="14" rx="5.5" ry="2.2" fill="currentColor"/>
+          <path d="M15 24v20" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".35"/>
+        </symbol>
+        <symbol id="ico-mask" viewBox="0 0 64 64">
+          <path d="M13 25c-9 0-9 16 1 16M51 25c9 0 9 16-1 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <rect x="12" y="19" width="40" height="28" rx="10" fill="currentColor"/>
+          <path d="M17 28h30M17 33h30M17 38h30" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+          <path d="M25 22.5h14" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+        </symbol>
+        <symbol id="ico-kitchen" viewBox="0 0 64 64">
+          <path d="M38 18h16v32H38z" fill="currentColor" opacity=".4"/>
+          <path d="M38 28h16M38 39h16" stroke="#fff" stroke-width="1.6" stroke-dasharray="2 2"/>
+          <path d="M14 10v44a12 4.5 0 0 0 24 0V10z" fill="currentColor"/>
+          <ellipse cx="26" cy="10" rx="12" ry="4.5" fill="currentColor"/>
+          <ellipse cx="26" cy="10" rx="12" ry="4.5" fill="#fff" opacity=".55"/>
+          <ellipse cx="26" cy="10" rx="4" ry="1.6" fill="currentColor"/>
+          <path d="M14 26a12 4.5 0 0 0 24 0M14 40a12 4.5 0 0 0 24 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="2 2" opacity=".7"/>
+        </symbol>
+        <symbol id="ico-facial" viewBox="0 0 64 64">
+          <path d="M14 24h36l6 8H8z" fill="currentColor" opacity=".7"/>
+          <rect x="24" y="27" width="16" height="4" rx="2" fill="#000" opacity=".22"/>
+          <path d="M26 30c-2-9 2-16 7-21 1 6 9 9 7 21z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="8" y="32" width="48" height="22" rx="3" fill="currentColor"/>
+          <path d="M8 42h48" stroke="#fff" stroke-width="3" opacity=".35"/>
+          <circle cx="18" cy="47" r="2" fill="#fff" opacity=".6"/>
+        </symbol>
+      </svg>
       <div class="bubbles" aria-hidden="true">
         <span style="--x:6%;--s:18px;--t:13s;--delay:0s;--drift:24px"></span>
         <span style="--x:14%;--s:10px;--t:11s;--delay:3s;--drift:-16px"></span>
@@ -205,33 +255,84 @@
         <span style="--x:72%;--s:30px;--t:18s;--delay:2s;--drift:26px"></span>
         <span style="--x:90%;--s:22px;--t:14s;--delay:10s;--drift:16px"></span>
       </div>
+      <div class="hero-floaters" aria-hidden="true" data-hero-floaters>
+        <div class="floater-layer floater-layer--far" data-depth="8">
+          <span class="floater" style="--x:3%;--y:12%;--t:24s;--d:-4s;--r:-14deg;--dx:16px;--fc:#c2410c"><svg><use href="#ico-facial"/></svg></span>
+          <span class="floater" style="--x:44%;--y:6%;--t:26s;--d:-11s;--r:10deg;--dx:-14px;--fc:#075985"><svg><use href="#ico-toilet"/></svg></span>
+          <span class="floater floater--desk" style="--x:58%;--y:78%;--t:22s;--d:-7s;--r:-8deg;--dx:12px;--fc:#be123c"><svg><use href="#ico-serviettes"/></svg></span>
+          <span class="floater" style="--x:90%;--y:60%;--t:28s;--d:-15s;--r:16deg;--dx:-18px;--fc:#0f766e"><svg><use href="#ico-mask"/></svg></span>
+          <span class="floater floater--desk" style="--x:36%;--y:95%;--t:25s;--d:-2s;--r:6deg;--dx:14px;--fc:#15803d"><svg><use href="#ico-kitchen"/></svg></span>
+        </div>
+        <div class="floater-layer floater-layer--mid" data-depth="18">
+          <span class="floater" style="--x:41%;--y:86%;--t:19s;--d:-6s;--r:12deg;--dx:20px;--fc:#6d28d9"><svg><use href="#ico-diaper"/></svg></span>
+          <span class="floater floater--desk" style="--x:52%;--y:18%;--t:21s;--d:-13s;--r:-10deg;--dx:-16px;--fc:#0f766e"><svg><use href="#ico-mask"/></svg></span>
+          <span class="floater" style="--x:86%;--y:8%;--t:18s;--d:-3s;--r:-16deg;--dx:-20px;--fc:#be123c"><svg><use href="#ico-serviettes"/></svg></span>
+          <span class="floater floater--desk" style="--x:47%;--y:62%;--t:20s;--d:-9s;--r:8deg;--dx:18px;--fc:#15803d"><svg><use href="#ico-kitchen"/></svg></span>
+        </div>
+        <div class="floater-layer floater-layer--near" data-depth="32">
+          <span class="floater floater--desk" style="--x:-1%;--y:40%;--t:16s;--d:-5s;--r:-10deg;--dx:22px;--fc:#6d28d9"><svg><use href="#ico-diaper"/></svg></span>
+          <span class="floater" style="--x:93%;--y:84%;--t:17s;--d:-10s;--r:14deg;--dx:-22px;--fc:#c2410c"><svg><use href="#ico-facial"/></svg></span>
+          <span class="floater floater--desk" style="--x:62%;--y:-2%;--t:15s;--d:-1s;--r:18deg;--dx:-18px;--fc:#075985"><svg><use href="#ico-toilet"/></svg></span>
+        </div>
+      </div>
       <div class="hero-grid-wrap relative max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16 lg:py-24 grid lg:grid-cols-12 gap-8 lg:gap-8 items-center">
         <div class="lg:col-span-7 text-center lg:text-left">
           <!-- <span class="hero-badge anim-in mb-5"><i class="fas fa-industry" aria-hidden="true"></i> Sri Lankan manufacturer · Galle</span> -->
-          <h1 style="--d:120ms" class="anim-in text-[2.35rem] sm:text-6xl lg:text-7xl font-semibold leading-[1.05] text-[var(--navy)] mb-4 sm:mb-6 mt-4">
+          <h1 style="--d:120ms" class="anim-in uppercase text-[2.35rem] sm:text-6xl lg:text-7xl font-semibold leading-[1.05] text-[var(--navy)] mb-4 sm:mb-6 mt-4">
             Hygiene essentials, <span class="accent-italic accent-italic--deep is-shining">crafted with care</span>
           </h1>
           <p style="--d:240ms" class="anim-in text-[0.98rem] sm:text-lg text-[var(--muted)] max-w-lg mx-auto lg:mx-0 mb-7 sm:mb-9 leading-relaxed">
             Tissue, masks, baby care, and sanitary products — made locally, packed to your specification, and supplied to retailers, distributors, and institutions.
           </p>
-          <div style="--d:360ms" class="anim-in flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
+          <div style="--d:360ms" class="anim-in hidden md:flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
             <a href="contact.html" class="btn-primary inline-flex">Request a quote <i class="fas fa-arrow-right text-sm" aria-hidden="true"></i></a>
             <a href="products.html" class="btn-outline inline-flex !py-[0.85rem] !px-[1.45rem]">Explore products</a>
           </div>
         </div>
 
         <div style="--d:300ms" class="anim-in lg:col-span-5 flex justify-center">
-          <div class="product-stage" role="img" aria-label="Elegant hygiene products: tissue rolls, face masks, baby diapers, and soaps">
+          <div class="product-stage" data-showcase-stage style="--stage-c1:#f43f5e;--stage-c2:#be123c">
             <div class="blob" aria-hidden="true"></div>
-            <div class="blob-core" aria-hidden="true">
-              <i class="fas fa-droplet drop" aria-hidden="true"></i>
-              <p class="serif text-3xl sm:text-4xl font-semibold mt-3 leading-none">Clean · Soft · Safe</p>
-              <p class="text-[11px] uppercase tracking-[0.24em] font-bold text-white/85 mt-3">Everyday hygiene</p>
+            <div class="blob-core">
+              <div class="showcase" aria-hidden="true">
+                <div class="showcase__item is-active" style="--c1:#f43f5e;--c2:#be123c">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-serviettes"/></svg></span>
+                  <span class="showcase__name">Paper Serviettes</span>
+                  <span class="showcase__tag">Soft &amp; absorbent</span>
+                </div>
+                <div class="showcase__item" style="--c1:#8b5cf6;--c2:#6d28d9">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-diaper"/></svg></span>
+                  <span class="showcase__name">Baby Diapers</span>
+                  <span class="showcase__tag">Gentle all-day care</span>
+                </div>
+                <div class="showcase__item" style="--c1:#0ea5e9;--c2:#075985">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-toilet"/></svg></span>
+                  <span class="showcase__name">Toilet Tissue</span>
+                  <span class="showcase__tag">Strong &amp; soft rolls</span>
+                </div>
+                <div class="showcase__item" style="--c1:#14b8a6;--c2:#0f766e">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-mask"/></svg></span>
+                  <span class="showcase__name">Face Masks</span>
+                  <span class="showcase__tag">3-ply, KN95 &amp; surgical</span>
+                </div>
+                <div class="showcase__item" style="--c1:#22c55e;--c2:#15803d">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-kitchen"/></svg></span>
+                  <span class="showcase__name">Kitchen Towels</span>
+                  <span class="showcase__tag">Quick to absorb</span>
+                </div>
+                <div class="showcase__item" style="--c1:#f59e0b;--c2:#c2410c">
+                  <span class="showcase__plate"><svg class="showcase__art"><use href="#ico-facial"/></svg></span>
+                  <span class="showcase__name">Facial Box Tissue</span>
+                  <span class="showcase__tag">Gentle on skin</span>
+                </div>
+              </div>
             </div>
-            <div class="float-card float-card--1" style="--t:6s"><span class="icon-bubble"><i class="fas fa-toilet-paper" aria-hidden="true"></i></span> Tissue rolls</div>
-            <div class="float-card float-card--2" style="--t:7s;--delay:-2s"><span class="icon-bubble"><i class="fas fa-head-side-mask" aria-hidden="true"></i></span> Face masks</div>
-            <div class="float-card float-card--3" style="--t:6.5s;--delay:-4s"><span class="icon-bubble"><i class="fas fa-baby" aria-hidden="true"></i></span> Baby diapers</div>
-            <div class="float-card float-card--4" style="--t:7.5s;--delay:-1s"><span class="icon-bubble"><i class="fas fa-pump-soap" aria-hidden="true"></i></span> Soaps &amp; sanitizers</div>
+            <button type="button" class="float-card float-card--1 is-lit" style="--t:6s;--delay:0s;--c1:#f43f5e;--c2:#be123c" data-show="0" aria-pressed="true"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-serviettes"/></svg></span> PAPER SERVIETTES</button>
+            <button type="button" class="float-card float-card--2" style="--t:7s;--delay:-2s;--c1:#8b5cf6;--c2:#6d28d9" data-show="1" aria-pressed="false"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-diaper"/></svg></span> BABY DIAPERS</button>
+            <button type="button" class="float-card float-card--3" style="--t:6.5s;--delay:-4s;--c1:#0ea5e9;--c2:#075985" data-show="2" aria-pressed="false"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-toilet"/></svg></span> TOILET TISSUE</button>
+            <button type="button" class="float-card float-card--4" style="--t:7.5s;--delay:-1s;--c1:#14b8a6;--c2:#0f766e" data-show="3" aria-pressed="false"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-mask"/></svg></span> FACE MASKS</button>
+            <button type="button" class="float-card float-card--5" style="--t:6.8s;--delay:-3s;--c1:#22c55e;--c2:#15803d" data-show="4" aria-pressed="false"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-kitchen"/></svg></span> KITCHEN TOWELS</button>
+            <button type="button" class="float-card float-card--6" style="--t:7.2s;--delay:-5s;--c1:#f59e0b;--c2:#c2410c" data-show="5" aria-pressed="false"><span class="icon-bubble"><svg aria-hidden="true"><use href="#ico-facial"/></svg></span> FACIAL TISSUE</button>
           </div>
         </div>
       </div>
@@ -248,7 +349,7 @@
     </section>
 
     <section class="sec-pad px-4 sm:px-6 py-10 sm:py-12 bg-white border-y border-[var(--line)]">
-      <p class="speakable-intro max-w-3xl mx-auto text-center text-[var(--muted)] leading-relaxed text-base sm:text-lg">
+      <p class="speakable-intro uppercase tracking-wide max-w-3xl mx-auto text-center text-[var(--muted)] leading-relaxed text-base sm:text-lg">
         <strong class="text-[var(--navy)] font-semibold">Elegant Enterprises</strong> is a sanitary and hygiene manufacturer in Galle, Sri Lanka — tissue, masks, baby care, and related lines for trade buyers island-wide.
       </p>
     </section>
@@ -259,12 +360,13 @@
         <div class="reveal flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 sm:mb-12">
           <div class="sec-head">
             <p class="eyebrow mb-4">Our range</p>
-            <h2 id="products-manufacture-heading" class="sec-title">Our product range</h2>
+            <h2 id="products-manufacture-heading" class="sec-title uppercase">Our product range</h2>
             <p class="sec-sub">Open any product to see its items and a short description of each.</p>
           </div>
           <a href="products.html" class="text-sm font-bold text-[var(--brand)] inline-flex items-center gap-2 hover:gap-3 transition-all">All product details <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i></a>
         </div>
-        <div class="range-showcase">
+        <div class="range-slider" data-slider role="region" aria-roledescription="carousel" aria-labelledby="products-manufacture-heading">
+        <div class="range-showcase" data-slider-track tabindex="0">
           <a href="products.html#serviettes" class="range-card">
             <span class="num">01</span>
             <span class="icon-bubble"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
@@ -308,6 +410,14 @@
             <span class="go">View items <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i></span>
           </a>
         </div>
+        <div class="range-slider__controls">
+          <div class="range-slider__dots" data-slider-dots></div>
+          <div class="range-slider__arrows">
+            <button type="button" class="range-slider__btn" data-slider-prev aria-label="Previous products"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+            <button type="button" class="range-slider__btn" data-slider-next aria-label="Next products"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        </div>
       </div>
     </section>
 
@@ -316,7 +426,7 @@
       <div class="max-w-7xl mx-auto">
         <div class="reveal sec-head sec-head--center">
           <p class="eyebrow eyebrow--light mb-4">Why Elegant</p>
-          <h2 id="why-partner-heading" class="sec-title">A manufacturing partner you can <span class="accent-italic">rely on</span></h2>
+          <h2 id="why-partner-heading" class="sec-title uppercase">A manufacturing partner you can <span class="accent-italic">rely on</span></h2>
           <p class="sec-sub">Consistent quality, clear labeling, and a team that answers the phone.</p>
         </div>
         <div class="why-grid">
@@ -349,7 +459,7 @@
       <div class="max-w-7xl mx-auto">
         <div class="reveal sec-head sec-head--center">
           <p class="eyebrow mb-4">Private label</p>
-          <h2 id="private-label-heading" class="sec-title">Your brand, <span class="italic text-[var(--brand)]">our production</span></h2>
+          <h2 id="private-label-heading" class="sec-title uppercase">Your brand, <span class="italic text-[var(--brand)]">our production</span></h2>
           <p class="sec-sub">Built for distributors, retailers, pharmacies, hotels, clinics, and corporate buyers.</p>
         </div>
         <ol class="flow">
@@ -379,7 +489,7 @@
           <div class="ft-visual">
             <i class="fas fa-industry bg" aria-hidden="true"></i>
             <p class="eyebrow eyebrow--light mb-3">Our plant</p>
-            <h2 id="galle-factory-heading" class="serif text-4xl sm:text-5xl font-semibold leading-[1.05]">Rooted in Galle</h2>
+            <h2 id="galle-factory-heading" class="serif uppercase text-4xl sm:text-5xl font-semibold leading-[1.05]">Rooted in Galle</h2>
             <p class="text-white/75 mt-2 text-sm">496 Akuressa Road, Galle 80000</p>
           </div>
           <div class="ft-body">
@@ -403,7 +513,7 @@
       <div class="reveal cta-sky max-w-7xl mx-auto rounded-[24px] sm:rounded-[32px] text-white px-5 sm:px-14 py-10 sm:py-16">
         <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 sm:gap-8 text-center lg:text-left">
           <div>
-            <h2 id="partner-cta-heading" class="text-[2rem] min-[400px]:text-4xl sm:text-5xl font-semibold leading-[1.05] mb-3">Partner with a local manufacturer</h2>
+            <h2 id="partner-cta-heading" class="uppercase text-[2rem] min-[400px]:text-4xl sm:text-5xl font-semibold leading-[1.05] mb-3">Partner with a local manufacturer</h2>
             <p class="text-white/90 text-base sm:text-lg">Share your products and volumes — we'll reply with availability and pricing.</p>
           </div>
           <div class="flex flex-col sm:flex-row gap-3 justify-center shrink-0">
@@ -453,7 +563,7 @@
 
   <a class="wa-float" href="https://wa.me/94741008160?text=Hello%20Elegant%20Enterprises%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=5" defer></script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

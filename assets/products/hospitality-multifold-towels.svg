@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Hospitality multifold towels">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbfe"/><stop offset="1" stop-color="#dff3fb"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#g)"/>
+<g fill="#fff" stroke="#9fd8ee" stroke-width="3"><path d="M135 100h130v30H135zM135 130h130v30H135zM135 160h130v30H135z"/></g>
+<text x="200" y="245" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#04243a">Hospitality multifold towels</text>
+<text x="200" y="270" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#5b7384">Photo coming soon</text>
+</svg>

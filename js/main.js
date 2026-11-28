@@ -3,7 +3,7 @@
   if (!document.querySelector('link[href*="premium.css"]')) {
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = 'css/premium.css?v=1';
+    l.href = 'css/premium.css?v=3';
     document.head.appendChild(l);
   }
 

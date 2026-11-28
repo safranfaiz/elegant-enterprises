@@ -29,7 +29,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
   padding-top: 1.5rem; border-top: 1px solid var(--line);
 }
 .hero-meta div { min-width: 0; }
-.hero-meta strong { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.9rem; line-height: 1; color: var(--navy); font-weight: 700; }
+.hero-meta strong { display: block; font-family: var(--font-sans); font-size: 1.9rem; line-height: 1; color: var(--navy); font-weight: 700; }
 .hero-meta span { display: block; margin-top: .3rem; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
 
 /* ---------- Trust band ---------- */
@@ -61,7 +61,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 /* ---------- Range showcase ---------- */
 .range-showcase { display: grid; gap: 1rem; grid-template-columns: 1fr; }
 @media (min-width: 640px) { .range-showcase { grid-template-columns: 1fr 1fr; gap: 1.25rem; } }
-@media (min-width: 1024px) { .range-showcase { grid-template-columns: repeat(2, 1fr); max-width: 56rem; margin-inline: auto; } }
+@media (min-width: 1024px) { .range-showcase { grid-template-columns: repeat(3, 1fr); } }
 
 .range-card {
   position: relative; display: flex; flex-direction: column; min-height: 17rem;
@@ -74,7 +74,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
   background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 60%, var(--brand-deep) 100%);
   transition: opacity .4s var(--ease);
 }
-.range-card .num { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1rem; font-weight: 700; color: rgba(0,123,176,.6); letter-spacing: .1em; transition: color .3s; }
+.range-card .num { font-family: var(--font-sans); font-size: 1rem; font-weight: 700; color: rgba(0,123,176,.6); letter-spacing: .1em; transition: color .3s; }
 .range-card h3 { font-size: 1.85rem; line-height: 1.08; color: var(--navy); font-weight: 600; margin-top: auto; transition: color .3s; }
 .range-card p { margin-top: .6rem; font-size: .88rem; line-height: 1.6; color: var(--muted); transition: color .3s; }
 .range-card .go { margin-top: 1.1rem; display: inline-flex; align-items: center; gap: .5rem; font-size: .85rem; font-weight: 700; color: var(--brand); transition: color .3s, gap .3s; }
@@ -180,7 +180,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
   /* full-height premium menu */
   #mobile-menu { max-height: calc(100vh - 70px); overflow-y: auto; border-radius: 0 0 24px 24px; }
-  #mobile-menu a:not(.btn-primary):not(.btn-whatsapp) { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; padding: .85rem .9rem !important; letter-spacing: -.01em; }
+  #mobile-menu a:not(.btn-primary):not(.btn-whatsapp) { font-family: var(--font-sans); font-size: 1.1rem; font-weight: 600; padding: .85rem .9rem !important; letter-spacing: -.01em; }
   #mobile-menu .btn-primary, #mobile-menu .btn-whatsapp { width: 100%; padding: 1rem; font-size: 1rem; }
 
   /* hero */

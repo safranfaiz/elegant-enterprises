@@ -3,7 +3,7 @@
   if (!document.querySelector('link[href*="premium.css"]')) {
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = 'css/premium.css?v=6';
+    l.href = 'css/premium.css?v=9';
     document.head.appendChild(l);
   }
 
@@ -349,6 +349,7 @@
     item.classList.add('is-active');
     stage.style.setProperty('--stage-c1', item.style.getPropertyValue('--c1'));
     stage.style.setProperty('--stage-c2', item.style.getPropertyValue('--c2'));
+    stage.classList.toggle('is-photo', item.hasAttribute('data-photo'));
     chips.forEach(function (chip, i) {
       chip.classList.toggle('is-lit', i === current);
       chip.setAttribute('aria-pressed', i === current ? 'true' : 'false');

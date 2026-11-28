@@ -1645,3 +1645,18 @@ header.is-scrolled { box-shadow: 0 10px 30px rgba(4, 36, 58, 0.08); }
   .showcase__item, .showcase__item.is-leaving { transform: none; transition: opacity .3s ease; }
   .product-stage { transition: none; }
 }
+
+/* Showcase: real product photo fills the stage for slides marked data-photo */
+.product-stage .blob { overflow: hidden; isolation: isolate; }
+.blob__photo, .blob__shade { position: absolute; inset: 0; opacity: 0; transition: opacity .7s ease; }
+.blob__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+.blob__shade { background: linear-gradient(to top, rgba(190, 18, 60, .92) 0%, rgba(190, 18, 60, .55) 22%, rgba(190, 18, 60, 0) 46%); }
+.product-stage.is-photo .blob__photo,
+.product-stage.is-photo .blob__shade { opacity: 1; }
+
+.showcase__item--photo { justify-content: flex-end; padding-bottom: 16cqmin; }
+.showcase__item--photo .showcase__plate { display: none; }
+
+@media (max-width: 639px) {
+  .showcase__item--photo { padding-bottom: 9cqmin; }
+}
